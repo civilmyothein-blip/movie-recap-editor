@@ -1,0 +1,15 @@
+{
+  "name": "ffmpeg-render",
+  "version": "1.0.0",
+  "description": "On-device FFmpeg subtitle burning for Movie Recap (FFmpegKit maintained fork)",
+  "main": "index.js",
+  "license": "GPL-3.0-only",
+  "capacitor": {
+    "android": {
+      "src": "android"
+    }
+  },
+  "peerDependencies": {
+    "@capacitor/core": "^7.0.0"
+  }
+}
