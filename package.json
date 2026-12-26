@@ -1,0 +1,20 @@
+{
+  "name": "movie-recap-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Movie Recap Android app - on-device FFmpeg subtitle burning, no backend",
+  "scripts": {
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "ffmpeg-render": "file:plugins/ffmpeg-render"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "typescript": "^5.6.0"
+  }
+}
