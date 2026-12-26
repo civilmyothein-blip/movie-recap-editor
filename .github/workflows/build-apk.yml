@@ -46,7 +46,7 @@ jobs:
       - name: Build debug APK (installable, debug-signed)
         working-directory: android
         run: |
-          chmod +x gradlew
+          sed -i 's/minSdkVersion = 23/minSdkVersion = 24/; s/minSdkVersion 23/minSdkVersion 24/' variables.gradle app/build.gradle 2>/dev/null; grep -rn minSdk variables.gradle; chmod +x gradlew
           ./gradlew assembleDebug -Dorg.gradle.jvmargs=-Xmx6g --stacktrace
 
       - name: Stage APK
