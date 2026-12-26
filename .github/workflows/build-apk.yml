@@ -47,7 +47,7 @@ jobs:
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --stacktrace
+          ./gradlew assembleDebug -Dorg.gradle.jvmargs=-Xmx6g --stacktrace
 
       - name: Stage APK
         run: |
